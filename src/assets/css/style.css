@@ -1,0 +1,52 @@
+ body {
+    font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+.Title{
+    color: #394e6a;
+    font-size: 18px;
+   
+}
+.Heading{
+    color:#394e6a;
+    font-size: 24px;
+    font-weight: 600;
+}
+.Explore{
+    color:#394e6a;
+    font-size: 27px;
+    font-weight: 600;
+
+}
+.Browse{
+    color: #394e6a;
+}
+.Maincard{
+    display: flex;
+    flex: auto;
+    flex-direction: column;
+}
+.View{
+    background-color: #eeeeee !important;
+    color:#394e6a !important;
+    font-size: 15px;
+}
+.Duration{
+    font-size: 13px;
+}
+.ViewTitle{
+    color: #394e6a;
+    font-size: 24px;
+}
+.Whole_Content {
+   background-color: #ffffff; /* white */
+   border-radius: 16px;
+   box-shadow: 0 4px 12px rgba(176, 197, 224, 0.3);
+   padding: 16px; /* optional, for spacing inside */
+}
+
+.fa-copy{
+    color: greenyellow;
+}
+body{
+    background-color: oklch(0.93 0.02 262.75 / 1);
+}
